@@ -1,0 +1,4 @@
+[project]
+name = "sitax"
+version = "0.1.0"
+description = "sitax: compact git utility for patch stat (python)"
